@@ -8,7 +8,7 @@ Gold ECG is an analytical dashboard for physical and paper-gold investors, analy
 
 - Real-time spot gold tracking for XAU/USD and other currencies
 - Interactive TradingView and SVG-based price charts
-- French financial RSS-feed aggregation
+- Up-to-date financial RSS-feed aggregation
 - Lexicon-based financial sentiment analysis
 - Bullish, neutral, and bearish headline classification
 - Macroeconomic indicators such as DXY, US 10-Year yields, central-bank gold purchases, and BRICS+ de-dollarization
